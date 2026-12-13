@@ -1,0 +1,65 @@
+---
+const links = [
+  { label: "Services", href: "#services" },
+  { label: "Why Astro", href: "#why-astro" },
+  { label: "Contact", href: "#contact" },
+];
+---
+
+<header class="site-header">
+  <div class="container inner">
+    <a href="/" class="logo">
+      <img src="/images/KSM Logo.png" alt="KSM Consulting" width="180" height="40" />
+    </a>
+    <nav aria-label="Main">
+      <ul>
+        {links.map((link) => (
+          <li><a href={link.href}>{link.label}</a></li>
+        ))}
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<style>
+  .site-header {
+    background: var(--navy);
+    color: var(--white);
+  }
+  .inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding-block: 1rem;
+  }
+  .logo {
+    color: var(--white);
+    font-weight: 800;
+    font-size: 1.25rem;
+    text-decoration: none;
+    letter-spacing: -0.02em;
+  }
+  .logo span {
+    color: var(--blue);
+    font-weight: 500;
+    margin-left: 0.35rem;
+  }
+  ul {
+    display: flex;
+    gap: 1.5rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  nav a {
+    color: var(--white);
+    text-decoration: none;
+    font-weight: 500;
+  }
+  nav a:hover,
+  nav a:focus-visible {
+    color: var(--blue);
+  }
+</style>

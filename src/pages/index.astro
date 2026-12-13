@@ -1,10 +1,18 @@
 ---
 import Layout from "../layouts/Layout.astro";
+import Header from "../components/Header.astro";
+import Hero from "../components/Hero.astro";
 ---
 
 <Layout title="Astro Websites | KSM Consulting">
-  <main class="container">
-    <h1>Fast websites, built with Astro</h1>
-    <p>This page is coming together one step at a time.</p>
+  <Header />
+  <main>
+    <Hero
+      eyebrow="New from KSM Consulting"
+      heading="Fast websites, built with Astro"
+      text="Lightning-quick load times, top Core Web Vitals scores, and rock-solid security — for businesses that want a site that performs as well as it looks."
+      ctaLabel="Start your project"
+      ctaHref="#contact"
+    />
   </main>
 </Layout>
